@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Trastorno Depresivo Recurrente</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    overflow:hidden;
+    background:#000;
+}
+
+.slide{
+    width:100vw;
+    height:100vh;
+    position:absolute;
+    top:0;
+    left:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    background-size:cover;
+    background-position:center;
+    transition:all .8s ease;
+    opacity:0;
+    visibility:hidden;
+}
+
+.slide.active{
+    opacity:1;
+    visibility:visible;
+}
+
+.overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,.55);
+}
+
+.content{
+    position:relative;
+    z-index:2;
+    width:85%;
+    max-width:1200px;
+}
+
+.glass{
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,.2);
+    border-radius:25px;
+    padding:30px;
+}
+
+h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+h2{
+    font-size:2.2rem;
+    margin-bottom:20px;
+}
+
+p,li{
+    font-size:1.1rem;
+    line-height:1.6;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:rgba(255,255,255,.15);
+    padding:20px;
+    border-radius:20px;
+}
+
+.nav{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    z-index:999;
+}
+
+button{
+    padding:12px 20px;
+    border:none;
+    border-radius:12px;
+    cursor:pointer;
+    font-weight:bold;
+    margin-left:10px;
+}
+
+.progress{
+    position:fixed;
+    top:0;
+    left:0;
+    height:6px;
+    background:#7c3aed;
+    width:14%;
+    z-index:999;
+    transition:.5s;
+}
+</style>
+</head>
+
+<body>
+
+<div class="progress" id="progress"></div>
+
+<!-- DIAPOSITIVA 1 -->
+
+<section class="slide active"
+style="background-image:url('https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1600&q=80');">
+
+<div class="overlay"></div>
+
+<div class="content">
+<div class="glass">
+
+<h1>Trastorno Depresivo Recurrente en Niños</h1>
+
+<p>
+Diagnóstico, etiología, manifestaciones clínicas,
+tratamiento e intervención de enfermería.
+</p>
+
+<br>
+
+<p><strong>Curso:</strong> Salud Mental</p>
+<p><strong>Tema:</strong> Trastorno depresivo recurrente y trastornos relacionados</p>
+
+</div>
+</div>
+</section>
+
+<!-- DIAPOSITIVA 2 -->
+
+<section class="slide"
+style="background-image:url('https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=1600&q=80');">
+
+<div class="overlay"></div>
+
+<div class="content">
+<div class="glass">
+
+<h2>Etiología y Factores de Riesgo</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Factores Biológicos</h3>
+<ul>
+<li>Genética familiar</li>
+<li>Alteraciones neuroquímicas</li>
+<li>Disfunción serotoninérgica</li>
+<li>Alteraciones hormonales</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Factores Psicológicos</h3>
+<ul>
+<li>Desesperanza aprendida</li>
+<li>Baja autoestima</li>
+<li>Pensamientos negativos</li>
+<li>Dificultad emocional</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>Factores Sociales</h3>
+<ul>
+<li>Bullying</li>
+<li>Maltrato infantil</li>
+<li>Problemas familiares</li>
+<li>Pobreza y exclusión</li>
+</ul>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- DIAPOSITIVA 3 -->
+
+<section class="slide"
+style="background-image:url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1600&q=80');">
+
+<div class="overlay"></div>
+
+<div class="content">
+<div class="glass">
+
+<h2>Manifestaciones Clínicas</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Estado de ánimo</h3>
+<p>Irritabilidad, tristeza, apatía y llanto frecuente.</p>
+</div>
+
+<div class="card">
+<h3>Cognitivo</h3>
+<p>Dificultades de concentración y pensamientos negativos.</p>
+</div>
+
+<div class="card">
+<h3>Conductual</h3>
+<p>Aislamiento social y pérdida de interés en actividades.</p>
+</div>
+
+<div class="card">
+<h3>Físico</h3>
+<p>Alteraciones del sueño, apetito y fatiga constante.</p>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- DIAPOSITIVA 4 -->
+
+<section class="slide"
+style="background-image:url('https://images.unsplash.com/photo-1573497620053-ea5300f94f21?auto=format&fit=crop&w=1600&q=80');">
+
+<div class="overlay"></div>
+
+<div class="content">
+<div class="glass">
+
+<h2>Diagnóstico y Diagnóstico Diferencial</h2>
+
+<ul>
+<li>Entrevista clínica.</li>
+<li>Cuestionarios CDI y RADS-2.</li>
+<li>Evaluación del riesgo suicida.</li>
+<li>Descartar trastorno bipolar.</li>
+<li>Descartar TDAH.</li>
+<li>Descartar trastorno de ansiedad.</li>
+<li>Descartar trastorno distímico.</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<!-- DIAPOSITIVA 5 -->
+
+<section class="slide"
+style="background-image:url('https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&w=1600&q=80');">
+
+<div class="overlay"></div>
+
+<div class="content">
+<div class="glass">
+
+<h2>Tratamiento Multidisciplinario</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>Psicoterapia</h3>
+<p>Terapia Cognitivo Conductual y Terapia Interpersonal.</p>
+</div>
+
+<div class="card">
+<h3>Farmacoterapia</h3>
+<p>Fluoxetina, Sertralina y Escitalopram bajo supervisión médica.</p>
+</div>
+
+<div class="card">
+<h3>Equipo de Salud</h3>
+<p>Psiquiatra, psicólogo, enfermería, pediatra y trabajador social.</p>
+</div>
+
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- DIAPOSITIVA 6 -->
+
+<section class="slide"
+style="background-image:url('https://images.unsplash.com/photo-1582750433449-648ed127bb54?auto=format&fit=crop&w=1600&q=80');">
+
+<div class="overlay"></div>
+
+<div class="content">
+<div class="glass">
+
+<h2>Intervención de Enfermería</h2>
+
+<ul>
+<li>Valoración según NANDA.</li>
+<li>Control del riesgo suicida.</li>
+<li>Educación a padres y cuidadores.</li>
+<li>Apoyo emocional continuo.</li>
+<li>Seguimiento terapéutico.</li>
+<li>Fomento del afrontamiento familiar.</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<!-- DIAPOSITIVA 7 -->
+
+<section class="slide"
+style="background-image:url('https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1600&q=80');">
+
+<div class="overlay"></div>
+
+<div class="content">
+<div class="glass">
+
+<h2>Prevención de Recaídas y Conclusiones</h2>
+
+<ul>
+<li>Identificación temprana de síntomas.</li>
+<li>Seguimiento multidisciplinario.</li>
+<li>Educación familiar.</li>
+<li>Adherencia al tratamiento.</li>
+<li>Promoción de hábitos saludables.</li>
+<li>Apoyo escolar y social.</li>
+</ul>
+
+</div>
+</div>
+</section>
+
+<div class="nav">
+<button onclick="prevSlide()">◀ Anterior</button>
+<button onclick="nextSlide()">Siguiente ▶</button>
+</div>
+
+<script>
+
+const slides=document.querySelectorAll('.slide');
+const progress=document.getElementById('progress');
+
+let current=0;
+
+function showSlide(index){
+
+slides.forEach(slide=>{
+slide.classList.remove('active');
+});
+
+slides[index].classList.add('active');
+
+progress.style.width=((index+1)/slides.length)*100+'%';
+}
+
+function nextSlide(){
+
+current=(current+1)%slides.length;
+showSlide(current);
+
+}
+
+function prevSlide(){
+
+current=(current-1+slides.length)%slides.length;
+showSlide(current);
+
+}
+
+document.addEventListener('keydown',e=>{
+
+if(e.key==="ArrowRight") nextSlide();
+
+if(e.key==="ArrowLeft") prevSlide();
+
+});
+
+</script>
+
+</body>
+</html>
